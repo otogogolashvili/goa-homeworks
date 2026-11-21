@@ -1,13 +1,46 @@
-
-
-
-
-#input("type here!")
-#name= input("enter your name: ")
+#name = input("enter your name: ")
 #print(name)
-#surname = input("enter your surname: ")
-#print(name + surname)
 
-number = input("enter any number: ")
-name = "oto"
-print(number + name)
+#num= int(input("enter any number: "))
+#num_1= int(input("enter any number: "))
+#print(num + num_1)
+
+
+
+#age=int(input("enter your age: "))
+#print(type(age))
+
+
+#name="oto"
+#age= 13
+#height= 155
+#print(type(name))
+#print(type(age))
+#print(type(height))
+
+
+#1)მომხმარებელს შემოატანინეთ თავისი საყვარელი ფერი input-ის მეშვეობით, შეინახეთ იგი ცვლადში და დაბეჭდეთ ტექსტი: „თქვენი საყვარელი ფერია: [ფერი]“.
+
+color=input("თქვენი საყვარელი ფერია :")
+
+#2)მომხმარებელს შემოატანინეთ 2 ცალი რიცხვი სხვადასხვა დამოუკიდებელი input-ის მეშვეობით, თქვენი დავალებაა ეს რიცხვები გადაიყვანოთ მთელ რიცხვებად (int()) და დაბეჭდოთ მათი ნამრავლი.
+
+num_1=int(input("მთელი რიცხვი : "))
+num_2=int(input("მთელი რიცხვი : "))
+print(num_1*num_2)
+
+#3)მომხმარებელს შემოატანინეთ თავისი წელი (მაგალითად, დაბადების წელი), გადაიყვანეთ ის integer ტიპად, გამოთვალეთ რამდენი წლის იქნებიან 2026 წელს და დაბეჭდეთ შედეგი
+
+year=int(input("თქვენი დაბადებუს წელი"))
+age=2026
+print("In 2026, you will be", 13)
+#4)მომხმარებელს შემოატანინეთ რიცხვი input-ის მეშვეობით (ის ავტომატურად სტრიქონია), დაბეჭდეთ ამ შემოყვანილი მნიშვნელობის საწყისი მონაცემთა ტიპი, შემდეგ გადაიყვანეთ იგი int-ად და თავიდან დაბეჭდეთ მისი ახალი ტიპი.
+
+number = input("შეიყვანეთ რიცხვი: ")
+
+print("საწყისი მონაცემთა ტიპი:", type(number))
+
+number = int(number)
+
+print("ახალი მონაცემთა ტიპი:", type(number))
+print("hello world! ")

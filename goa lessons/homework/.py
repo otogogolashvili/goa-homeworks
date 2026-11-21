@@ -4,8 +4,8 @@ c=float(input("enter any number:"))
 
 
 
-number=float(input ("enter any number:"))
-number_1=float(input("enter your number:"))
+number=int(input ("enter any number:"))
+number_1=int(input("enter your number:"))
 print(number + number_1)
 
 
